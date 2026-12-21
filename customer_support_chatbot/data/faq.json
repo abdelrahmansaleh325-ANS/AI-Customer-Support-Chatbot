@@ -1,0 +1,14 @@
+[
+  {"category":"orders","question":"How can I track my order?","answer":"You can track your order from the Orders page in your account. Open the order and select 'Track shipment'. If you checked out as a guest, use the tracking link in your confirmation email."},
+  {"category":"orders","question":"Can I change or cancel my order?","answer":"Orders can usually be changed or cancelled before they are processed for shipping. Contact support with your order number as soon as possible."},
+  {"category":"shipping","question":"How long does delivery take?","answer":"Standard delivery usually takes 3–5 business days after dispatch. Delivery times may vary by destination and carrier."},
+  {"category":"shipping","question":"Do you offer international shipping?","answer":"International shipping availability depends on the destination. Enter your address at checkout to see available shipping methods and fees."},
+  {"category":"returns","question":"How do I return an item?","answer":"To start a return, open your Orders page, choose the item, and select 'Request a return'. Items must meet the conditions in our return policy."},
+  {"category":"returns","question":"When will I receive my refund?","answer":"After the returned item is received and inspected, refunds are usually processed within 5–10 business days. Your bank may need additional time to post the funds."},
+  {"category":"payments","question":"Which payment methods do you accept?","answer":"We accept major credit and debit cards. Available payment methods are shown at checkout and may vary by country."},
+  {"category":"payments","question":"My payment failed. What should I do?","answer":"Check that your card details and billing address are correct, confirm that your bank allows the transaction, and try again. If the issue continues, contact your bank or our support team."},
+  {"category":"account","question":"I forgot my password. How can I reset it?","answer":"Select 'Forgot password' on the sign-in page and follow the reset link sent to your registered email address. Check your spam folder if you do not see it."},
+  {"category":"account","question":"How can I update my email address?","answer":"Sign in, open Account Settings, and update your email address. You may be asked to verify the new address."},
+  {"category":"products","question":"How can I check product availability?","answer":"Product availability is displayed on each product page. If an item is out of stock, you can check back later for updates."},
+  {"category":"support","question":"How do I contact a human support agent?","answer":"I can help with common questions. For an issue that needs personal assistance, please contact the support team through the Contact Us page and include your order number if relevant."}
+]
